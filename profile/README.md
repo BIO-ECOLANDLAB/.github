@@ -6,6 +6,10 @@ Understanding biodiversity in changing landscapes through ecological theory, lon
 
 This organization provides a shared space for scientific software, ecological models and analytical workflows developed by Ecoland Lab researchers.
 
+## Research software
+
+- **[medLDM — Mediterranean Landscape Dynamic Model](https://github.com/nuaquilue/medLDM)** — R package for simulating wildfires, land-cover change, forest management and vegetation dynamics. Developed by Núria Aquilué and collaborators; hosted in the original repository.
+
 ## Explore and contribute
 
 - [Scientific code catalogue](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue)
