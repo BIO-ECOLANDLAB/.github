@@ -10,6 +10,8 @@ This organization provides a shared space for scientific software, ecological mo
 
 - **[medLDM — Mediterranean Landscape Dynamic Model](https://github.com/nuaquilue/medLDM)** — R package for simulating wildfires, land-cover change, forest management and vegetation dynamics. Developed by Núria Aquilué and collaborators; hosted in the original repository.
 
+- **[Sci2DB — Science to database](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue/issues/1)** — Python tool for evidence synthesis and systematic review screening, by Geanderson Ambrosio. Under development; private code, access on request.
+
 ## Explore and contribute
 
 - [Scientific code catalogue](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue)
