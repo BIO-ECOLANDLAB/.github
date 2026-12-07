@@ -12,6 +12,8 @@ This organization provides a shared space for scientific software, ecological mo
 
 - **[Sci2DB — Science to database](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue/issues/1)** — Python tool for evidence synthesis and systematic review screening, by Geanderson Ambrosio. Under development; private code, access on request.
 
+- **[EBBA Live](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue/issues/2)** — Tool for mapping European breeding bird distributions and their changes at 10 km resolution, by Guillem Pocull. Private code; access on request.
+
 ## Explore and contribute
 
 - [Scientific code catalogue](https://github.com/BIO-ECOLANDLAB/lab-code-catalogue)
